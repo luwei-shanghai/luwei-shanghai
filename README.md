@@ -1,16 +1,23 @@
-## Hi there 👋
+# 陆伟｜上海老建筑「拾光者」
 
-<!--
-**luwei-shanghai/luwei-shanghai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Lu Wei speaking about Shanghai’s historic buildings](https://github.com/luwei-shanghai.png)
 
-Here are some ideas to get you started:
+我用现场影像和历史资料记录上海老洋房片区，关注建筑、人物、修缮与真实使用。现任樂恒地产市场部总监，与董鸣亭合著《上海老洋房的故事》。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 经历与作品
+
+- 20 年上海老洋房行业经验。
+- 策划上海电视台《边走边拍·老洋房估值》三季，采访 40 栋老洋房业主。
+- 参与上海图书馆东馆《四明公所·上海辰光》展览策划与摄影。
+- 整理 1850—1950 年上海历史资料，建立建筑、人物与档案之间的可查证联系。
+
+## 我的项目
+
+- [上海老洋房片区研究](https://github.com/luwei-shanghai/shanghai-historic-villas-research)
+- **微信名片小程序：上海老洋房的故事**。在微信搜索「上海老洋房的故事」
+
+小程序中收录我的完整履历、出版书籍、公共活动、建筑研究和历史资料项目。
+
+## 合作
+
+欢迎就上海老洋房片区研究、建筑与家族档案、展览及出版项目交流。经纪业务请通过樂恒地产官方渠道联系。
