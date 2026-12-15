@@ -6,11 +6,12 @@ I document Shanghai’s historic-villa neighborhoods through field photography a
 
 ## 经历与作品｜Experience & Work
 
+- 拍摄过 2,000 多套上海老建筑。
 - 20 年上海老洋房行业经验。
 - 策划上海电视台《边走边拍·老洋房估值》三季，采访 40 栋老洋房业主。
 - 参与上海图书馆东馆《四明公所·上海辰光》展览策划与摄影。
 - 整理 1850—1950 年上海历史资料，建立建筑、人物与档案之间的可查证联系。
-
+- Photographed more than 2,000 historic homes across Shanghai.
 - 20 years of experience in Shanghai’s historic-villa sector.
 - Planned three seasons of Shanghai TV’s *Walking and Filming: Valuing Old Villas*, interviewing owners connected with 40 villas.
 - Contributed to the planning and photography of the *Siming Guild Hall: Shanghai Memories* exhibition at Shanghai Library East.
